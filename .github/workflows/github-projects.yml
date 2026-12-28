@@ -6,6 +6,9 @@ on:
       - opened
       - labeled
       - edited
+permissions:
+  contents: read
+  projects: write
 jobs:
   add-to-project:
     name: Add issues to the relevant GitHub Projects project
